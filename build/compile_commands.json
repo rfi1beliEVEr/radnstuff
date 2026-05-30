@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/rosemarieincorvaia/problem09/build",
+  "command": "/usr/bin/aarch64-linux-gnu-g++   -g -std=gnu++11 -o CMakeFiles/test_image.dir/test_image.cpp.o -c /home/rosemarieincorvaia/problem09/test_image.cpp",
+  "file": "/home/rosemarieincorvaia/problem09/test_image.cpp",
+  "output": "CMakeFiles/test_image.dir/test_image.cpp.o"
+},
+{
+  "directory": "/home/rosemarieincorvaia/problem09/build",
+  "command": "/usr/bin/aarch64-linux-gnu-g++   -g -std=gnu++11 -o CMakeFiles/test_image.dir/Image.cpp.o -c /home/rosemarieincorvaia/problem09/Image.cpp",
+  "file": "/home/rosemarieincorvaia/problem09/Image.cpp",
+  "output": "CMakeFiles/test_image.dir/Image.cpp.o"
+}
+]

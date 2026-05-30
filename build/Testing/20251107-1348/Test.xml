@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20251107-1348-Experimental"
+	Name="(empty)"
+	Generator="ctest-4.3.3"
+	CompilerName=""
+	CompilerVersion=""
+	OSName="Linux"
+	Hostname="RosieSurface1"
+	OSRelease="6.6.114.1-microsoft-standard-WSL2"
+	OSVersion="#1 SMP PREEMPT_DYNAMIC Mon Dec  1 20:48:54 UTC 2025"
+	OSPlatform="aarch64"
+	Is64Bits="1"
+	VendorString=""
+	VendorID="Unknown Manufacturer"
+	FamilyID="8"
+	ModelID="0"
+	ModelName=""
+	ProcessorCacheSize="0"
+	NumberOfLogicalCPU="12"
+	NumberOfPhysicalCPU="12"
+	TotalVirtualMemory="2048"
+	TotalPhysicalMemory="7727"
+	LogicalProcessorsPerPhysical="1"
+	ProcessorClockFrequency="0.000000"
+	>
+	<Testing>
+		<StartDateTime>May 29 16:53 EDT</StartDateTime>
+		<StartTestTime>1780087998</StartTestTime>
+		<TestList/>
+		<EndDateTime>May 29 16:53 EDT</EndDateTime>
+		<EndTestTime>1780087998</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>
